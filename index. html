@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Free Fire Gaming</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:url("https://wallpapercave.com/wp/wp5128415.jpg");
+background-size:cover;
+color:white;
+text-align:center;
+}
+
+header{
+background:black;
+padding:20px;
+font-size:30px;
+color:orange;
+}
+
+.menu{
+background:#111;
+padding:10px;
+}
+
+.menu a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-size:18px;
+}
+
+.menu a:hover{
+color:orange;
+}
+
+.box{
+margin:40px;
+padding:20px;
+background:rgba(0,0,0,0.6);
+border-radius:10px;
+}
+
+button{
+padding:10px 20px;
+font-size:18px;
+background:orange;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:red;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+🔥 FREE FIRE GAMING 🔥
+</header>
+
+<div class="menu">
+<a href="#">Home</a>
+<a href="#">Videos</a>
+<a href="#">About</a>
+</div>
+
+<div class="box">
+<h1>Welcome Gamer</h1>
+<p>Yaha Free Fire ke best gameplay videos milenge.</p>
+<button>Subscribe</button>
+</div>
+
+<div class="box">
+<h2>Latest Video</h2>
+
+<iframe width="300" height="200"
+src="https://www.youtube.com/embed/dQw4w9WgXcQ">
+</iframe>
+
+</div>
+
+</body>
+</html>
